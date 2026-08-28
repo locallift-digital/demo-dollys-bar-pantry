@@ -1,0 +1,17 @@
+{
+  "name": "Dolly’s Bar & Pantry",
+  "monogram": "D",
+  "label": "Pub · Pantry · Family-run",
+  "headline": "Tradition, poured with a fresh point of view.",
+  "intro": "A relaxed digital home that brings together the character of a traditional family-run pub and the welcoming Pantry coffee shop.",
+  "address": "Balfeddock, Slane, Co. Meath · C15 WC57",
+  "sectionHeadline": "Two welcoming experiences, one clear story.",
+  "sectionCopy": "The design gives the pub and Pantry their own rhythm while keeping the overall journey simple. Exact menu details, pricing, hours and photography remain owner-confirmed.",
+  "visitCopy": "A dedicated visit section gives guests the Balfeddock location first, with opening details ready to add after owner confirmation.",
+  "offerings": [
+    {"title": "The Pantry", "text": "Speciality coffee, treats and artisan food presented in a quick, inviting format."},
+    {"title": "The Bar", "text": "A warm introduction to the pub atmosphere without turning the site into a generic template."},
+    {"title": "Flexible visits", "text": "Clear space for owner-confirmed seating and takeaway information."}
+  ],
+  "theme": {"ink": "#2a1c18", "paper": "#f5eadb", "accent": "#9c3d2c", "soft": "#dfc5a5", "deep": "#44271f"}
+}
